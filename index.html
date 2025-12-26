@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AniFinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+    AniFinder🎌 
+    </header>
+    <div class="page-wrapper">
+    <div class="container">
+    
+        <h2>AniFinder🎌 </h2>
+        <br>
+    <form id="animeForm" action="">
+        <h3>1. What do you want?</h3>
+        <label>
+        <input type="radio" name="type" value="anime" required> Anime
+        </label><br>
+        <label>
+        <input type="radio" name="type" value="manga"> Manga
+        </label><br>
+        <label>
+        <input type="radio" name="type" value="movie"> Movie
+        </label><br>
+
+
+        <br><br>
+
+        <h3>2. Choose a genre</h3>
+        <select name="genre">
+            <option value="">-- Select Genre --</option>
+            <option value="action">Action🔥</option>
+            <option value="romance">Romance💖</option>
+            <option value="horror">Horror👻</option>
+            <option value="fantasy">Fantasy✨</option>
+            <option value="slice">Slice of Life🌸</option>
+            <option value="mystery">Mystery🕵️</option>
+        </select>
+
+        <br><br>
+
+        <h3>3. How big do you want it?</h3>
+        <input type="radio" name="size" id="small" value="small">
+        <label for="small">Small</label><br>
+        <input type="radio" name="size" id="medium" value="medium">
+        <label for="medium">Medium</label><br>
+        <input type="radio" name="size" id="big" value="big">
+        <label for="big">Big</label>
+
+        <br><br>
+
+        <button type="submit">Recommend</button>
+        <button type="button" id="editorsChoice">⭐ Editor’s Choice</button>
+
+
+    </form>
+    </div>
+      <div id="resultsContainer" class="hidden">
+      <h3>Recommendations</h3>
+      <div id="results" class="products-grid"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <footer class="footer">
+    Made by Abhyudaya😎
+    </footer>
+</body>
+</html>
